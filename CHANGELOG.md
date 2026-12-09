@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.3.0] - 2026-12-09
+
+### Added
+- Twice as much English content: 474 riddles (was 180), 295 against-the-clock
+  themes (110), 258 proper-name themes (120), 423 Great-Pyramid sets (200)
+  and 1,848 ping-pong words (858). The no-repeat history (4,000 items per
+  language) still covers all of them, so the new items come up before any
+  repeats.
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Content in both languages no longer uses characters, films or brands still
+  under copyright or trademark (superheroes, Star Wars, Harry Potter, Tolkien,
+  Disney, Peanuts, Muppets, Tintin, Astérix, Lucky Luke, Spirou, Le Petit
+  Prince, Pagnol's characters, film titles...) nor Guy Fawkes. Public-domain
+  tales, myths and classic books stay. Removed themes and riddles are dropped;
+  Great-Pyramid sets keep their size, with public-domain book, play, song and
+  fable titles in place of film titles. French: 412 riddles (was 433), 254
+  against-the-clock themes (260), 218 proper-name themes (234), 1,799
+  ping-pong words (1,820). Items dealt in a given session can differ from
+  before.
+
 ## [1.2.9] - 2026-12-09
 
 ### Changed

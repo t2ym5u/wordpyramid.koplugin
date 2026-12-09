@@ -34,7 +34,8 @@ local W          = lrequire("widgets")
 
 local DeviceScreen = Device.screen
 
--- Items remembered across games, per language (all kinds: ~3100 in French).
+-- Items remembered across games, per language (all kinds: ~3100 in French,
+-- ~3400 in English).
 local SEEN_MAX = 4000
 local KINDS = { "riddles", "names", "clock", "pyramid", "words" }
 
